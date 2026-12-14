@@ -29,6 +29,8 @@ Raw base: `https://raw.githubusercontent.com/kadrmas126-cpu/laboro-email-assets/
 | `ikona-email.png` | ikonka e-mailu |
 | `ikona-web.png` | ikonka webu |
 | `pruh-doprava-v3.png` | spodní dopravní pás (průhledné pozadí) |
+| `pruh-pf2027.png` | sezónní zimní pás PF 2027 (Vánoce 2026, průhledné pozadí) |
+| `pruh-pf2027-overkill.gif` | animovaná verze zimního pásu (jen pro pobavení) |
 
 ## Plán do budoucna — přesun na firemní web
 
